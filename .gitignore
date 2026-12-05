@@ -1,0 +1,34 @@
+@'
+# ---------- Android / Android Studio ----------
+*.iml
+.gradle/
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+keystore.properties
+google-services.json
+.DS_Store
+!gradle/wrapper/gradle-wrapper.jar
+
+# ---------- Backend (Node) ----------
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# ---------- Secrets: never commit ----------
+.env
+.env.*
+!.env.example
+*.pem
+secrets.json
+'@ | Set-Content -Encoding utf8 .gitignore
